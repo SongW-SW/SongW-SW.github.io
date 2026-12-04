@@ -162,229 +162,217 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 ## 📜 _Selected Publications_
 
-### **2026**
+### World Model
 
-#### World Model
-
-- **arXiv**: *ViLFlow: Parallel Vision-Language Generation with Continuous Latent Flows* [**[PDF]**](https://arxiv.org/pdf/2611.24240)  
+- **2026 · arXiv**: *ViLFlow: Parallel Vision-Language Generation with Continuous Latent Flows* [**[PDF]**](https://arxiv.org/pdf/2611.24240)<br>
   Kevin Zhai, Bian Sun, Zhenyi Wang, **Song Wang**.
 
-- **arXiv**: *PatientWM: Towards Generalizable Clinical World Models via Unified Patient States* [**[PDF]**](https://arxiv.org/pdf/2610.17059)  
+- **2026 · arXiv**: *PatientWM: Towards Generalizable Clinical World Models via Unified Patient States* [**[PDF]**](https://arxiv.org/pdf/2610.17059)<br>
   Ziwen Kan, Jie Peng, Bo Yan, Daniel Hobley, Zheng Zhang, Yu Tian, Tianlong Chen, **Song Wang**.
 
-- **arXiv**: *SafeDream: Safety World Model for Proactive Early Jailbreak Detection* [**[PDF]**](https://arxiv.org/pdf/2604.16824)  
+- **2026 · arXiv**: *SafeDream: Safety World Model for Proactive Early Jailbreak Detection* [**[PDF]**](https://arxiv.org/pdf/2604.16824)<br>
   Bo Yan, Weikai Lin, Yaochen Zhu, **Song Wang**.
 
-- **arXiv**: *VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2609.25376)  
+- **2026 · arXiv**: *VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2609.25376)<br>
   J. Xu, Q. Jin, M. Chen, **Song Wang**, Y. Sui, Y. Shi.
 
-- **arXiv**: *Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2610.38661)  
+- **2026 · arXiv**: *Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2610.38661)<br>
   J. Xu, X. Hu, M. Chen, **Song Wang**, Y. Ye, Y. Shi.
 
-- **Preprint**: *A Survey of World Model Benchmarks* [**[Project]**](https://world-model-benchmarks.github.io/)  
+- **2026 · Preprint**: *A Survey of World Model Benchmarks* [**[Project]**](https://world-model-benchmarks.github.io/)<br>
   Zheng Zhang, Zhixiang Guo, Yuan Si, Siyuan Liang, Shunyu Liu, Weibo Gao, **Song Wang**, et al.
 
-#### Agentic System
+### Agentic System
 
-- **KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)  
+- **2026 · KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)<br>
   Junhong Lin, B. Zhang, **Song Wang**, et al.
 
-- **EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)  
+- **2026 · EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)<br>
   Bo Yan, Weikai Lin, **Song Wang**.
 
-- **ACL Findings**: *Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction* [**[PDF]**](https://aclanthology.org/2026.findings-acl.1168.pdf)  
+- **2026 · ACL Findings**: *Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction* [**[PDF]**](https://aclanthology.org/2026.findings-acl.1168.pdf)<br>
   X. Shen, Q. Zhang, **Song Wang**, Zhen Tan, et al.
 
-- **ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)  
+- **2026 · ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)<br>
   Junhong Lin, Xinyue Zeng, Jie Zhu, **Song Wang**, Julian Shun, Jun Wu, Dawei Zhou.
 
-- **ICLR**: *FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning*  
+- **2026 · ICLR**: *FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning*<br>
   X. Shen, **Song Wang**, Zhen Tan, et al.
 
-- **arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)  
+- **2026 · arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)<br>
   Tianyu Hu, Weikai Lin, W. Zhang, Jing Ma, **Song Wang**.
 
-- **arXiv**: *PROVISO: Provenance-Informed Action Selection for Secure LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27115)  
+- **2026 · arXiv**: *PROVISO: Provenance-Informed Action Selection for Secure LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27115)<br>
   Bo Yan, Q. Zhang, Ziwen Kan, F. Suya, **Song Wang**.
 
-- **arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)  
+- **2026 · arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)<br>
   Bo Yan, Q. Zhang, Zhen Tan, Tianlong Chen, **Song Wang**.
 
-- **arXiv**: *SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models* [**[PDF]**](https://arxiv.org/pdf/2610.26793)  
+- **2026 · arXiv**: *SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models* [**[PDF]**](https://arxiv.org/pdf/2610.26793)<br>
   R. Qian, L. Shi, Tianyu Hu, Bo Yan, **Song Wang**, Yu Tian.
 
-- **arXiv**: *HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety* [**[PDF]**](https://arxiv.org/pdf/2608.17597)  
+- **2026 · arXiv**: *HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety* [**[PDF]**](https://arxiv.org/pdf/2608.17597)<br>
   Y. Bai, J. Duan, Jie Peng, X. Wu, S. Liu, **Song Wang**, Tianlong Chen.
 
-#### Biomedical
-
-- **EMNLP Findings**: *NS-Copilot: An LLM-Driven Agent System for Autonomous Neuroscience Analysis* [**[PDF]**](https://aclanthology.org/2026.findings-emnlp.751.pdf)  
-  Wuche Liu, Yiran Qiao, Linlin Hou, Rui Yang, Shusen Pu, **Song Wang**, Jing Ma.
-
-- **Small Methods**: *GatorST: A Versatile Contrastive Meta-Learning Framework for Spatial Transcriptomic Data Analysis*  
-  Z. Zhang, Y. Liu, **Song Wang**, Q. Ma, Q. Song, J. Bian.
-
-- **arXiv**: *HeartAgent: An Autonomous Agent System for Explainable Differential Diagnosis in Cardiology* [**[PDF]**](https://arxiv.org/pdf/2603.10764)  
-  Shuang Zhou, K. Yu, **Song Wang**, et al.
-
-- **arXiv**: *AutoAdapt: Reliable Few-Shot Adaptation under Clinical Distribution Shifts* [**[PDF]**](https://arxiv.org/pdf/2610.11162)  
-  **Song Wang**, Jie Peng, Daniel Hobley, Z. Plotkin, Tianlong Chen.
-
-- **arXiv**: *UniMod: Enhancing Multi-Modal Medical Diagnosis through Cross-Modality and Within-Modality Alignment* [**[PDF]**](https://arxiv.org/pdf/2608.10316)  
-  Z. Gu, Weikai Lin, Shuang Zhou, Zihan Chen, **Song Wang**.
-
-- **arXiv**: *PAMF: Prior-Aware Multimodal Fusion for Incomplete Time Series Data* [**[PDF]**](https://arxiv.org/pdf/2606.06328)  
-  Ziwen Kan, Wugeng Zheng, Tianlong Chen, **Song Wang**.
-
-### **2025**
-
-- **NeurIPS 2025**: *BetaConform: Efficient MAP Estimation of LLM Ensemble Judgment Performance with Prior Transfer*  
+- **2025 · NeurIPS**: *BetaConform: Efficient MAP Estimation of LLM Ensemble Judgment Performance with Prior Transfer*<br>
   Huaizhi Qu, Inyoung Choi, Zhen Tan, **Song Wang**, Sukwon Yun, Qi Long, Faizan Siddiqui, Kwonjoon Lee, Tianlong Chen.
 
-- **NeurIPS 2025**: *Multi-Agent Debate for LLM Judges with Adaptive Stability Detection*  
+- **2025 · NeurIPS**: *Multi-Agent Debate for LLM Judges with Adaptive Stability Detection*<br>
   Tianyu Hu, Zhen Tan, **Song Wang**, Huaizhi Qu, Tianlong Chen.
 
-- **NeurIPS 2025**: *Hierarchical Demonstration Order Optimization for Many-shot In-Context Learning*  
+- **2025 · NeurIPS**: *Hierarchical Demonstration Order Optimization for Many-shot In-Context Learning*<br>
   Yinhan He, Wendy Zheng, **Song Wang**, Zaiyi Zheng, Yushun Dong, Yaochen Zhu, Jundong Li.
 
-- **EMNLP Main**: *AnyMAC: Cascading Flexible Multi-Agent Collaboration via Next-Agent Prediction* [**[PDF]**](https://arxiv.org/pdf/2506.17784)  
+- **2025 · EMNLP Main**: *AnyMAC: Cascading Flexible Multi-Agent Collaboration via Next-Agent Prediction* [**[PDF]**](https://arxiv.org/pdf/2506.17784)<br>
   **Song Wang**, Zhen Tan, Zihan Chen, Shuang Zhou, Tianlong Chen, Jundong Li.
-  
-- **EMNLP Main**: *Separate the Wheat from the Chaff: Winnowing Down Divergent Views in Retrieval Augmented Generation*  
+
+- **2025 · EMNLP Main**: *Separate the Wheat from the Chaff: Winnowing Down Divergent Views in Retrieval Augmented Generation*<br>
   **Song Wang\***, Zihan Chen\*, Peng Wang, Zhepei Wei, Zhen Tan, Yu Meng, Cong Shen, Jundong Li.
 
-- **EMNLP Main**: *Learning from Diverse Reasoning Paths with Routing and Collaboration*  
+- **2025 · EMNLP Main**: *Learning from Diverse Reasoning Paths with Routing and Collaboration*<br>
   Zhenyu Lei, Zhen Tan, **Song Wang**, Yaochen Zhu, Zihan Chen, Yushun Dong, Jundong Li.
 
-- **EMNLP Findings**: *From Cross-Task Examples to In-Task Prompts: A Graph-Based Pseudo-Labeling Framework for In-context Learning*  
+- **2025 · EMNLP Findings**: *From Cross-Task Examples to In-Task Prompts: A Graph-Based Pseudo-Labeling Framework for In-context Learning*<br>
   Zihan Chen, **Song Wang**, Xingbo Fu, Chengshuai Shi, Zhenyu Lei, Cong Shen, Jundong Li.
 
-- **EMNLP Findings**: *FIER: Fine-Grained and Efficient KV Cache Retrieval for Long-context LLM Inference*  
+- **2025 · EMNLP Findings**: *FIER: Fine-Grained and Efficient KV Cache Retrieval for Long-context LLM Inference*<br>
   Dongwei Wang, Zijie Liu, **Song Wang**, Yuxin Ren, Jianing Deng, Jingtong Hu, Tianlong Chen, Huanrui Yang.
 
-- **EMNLP Findings**: *CoRAG: Enhancing Hybrid Retrieval-Augmented Generation through a Cooperative Retriever Architecture*  
+- **2025 · EMNLP Findings**: *CoRAG: Enhancing Hybrid Retrieval-Augmented Generation through a Cooperative Retriever Architecture*<br>
   Zaiyi Zheng, **Song Wang**, Zihan Chen, Yaochen Zhu, Yinhan He, Liangjie Hong, Qi Guo, Jundong Li.
 
+- **2025 · ICML**: *MAPLE: Many-Shot Adaptive Pseudo-Labeling In-Context Learning* [**[PDF]**](https://arxiv.org/pdf/2505.16225)<br>
+  Zihan Chen\*, **Song Wang\***, Zhen Tan, Jundong Li, Cong Shen.
 
-- **KDD Dataset Track**: *Fairness-Aware Graph Learning: A Benchmark*  
-Yushun Dong, **Song Wang**, Zhenyu Lei, Zaiyi Zheng, Jing Ma, Chen Chen, Jundong Li.  
+- **2025 · ICLR**: *Reasoning of Large Language Models over Knowledge Graphs with Super-Relations*  [**[PDF]**](https://openreview.net/pdf?id=rTCJ29pkuA)<br>
+  **Song Wang**, Junhong Lin, Xiaojie Guo, Julian Shun, Jundong Li, Yada Zhu.
 
-- **ICML**: *MAPLE: Many-Shot Adaptive Pseudo-Labeling In-Context Learning* [**[PDF]**](https://arxiv.org/pdf/2505.16225)   
-Zihan Chen\*, **Song Wang\***, Zhen Tan, Jundong Li, Cong Shen.  
+- **2025 · AAAI <span style="color: red;">Oral</span>**: *Tuning-Free Accountable Intervention for LLM Deployment - A Metacognitive Approach*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/34710)<br>
+  Zhen Tan, Jie Peng, **Song Wang**, Lijie Hu, Tianlong Chen, Huan Liu.
 
-- **ICLR <span style="color: red;">Spotlight</span>**: *CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models* [**[PDF]**](https://arxiv.org/pdf/2407.02408) [**[GitHub]**](https://github.com/SongW-SW/CEB)  
-**Song Wang\***, Peng Wang\*, Tong Zhou, Yushun Dong, Zhen Tan, Jundong Li.  
-  
-- **ICLR**: *Reasoning of Large Language Models over Knowledge Graphs with Super-Relations*  [**[PDF]**](https://openreview.net/pdf?id=rTCJ29pkuA)  
-**Song Wang**, Junhong Lin, Xiaojie Guo, Julian Shun, Jundong Li, Yada Zhu.  
+- **2024 · NeurIPS**: *Mixture of Demonstrations for In-Context Learning* [**[PDF]**](https://proceedings.neurips.cc/paper_files/paper/2024/file/a0da098e0031f58269efdcba40eedf47-Paper-Conference.pdf)<br>
+  **Song Wang\***, Zihan Chen\*, Chengshuai Shi, Cong Shen, Jundong Li.
 
-- **ICLR**: *Graph Neural Networks Are More Than Filters: Revisiting and Benchmarking from A Spectral Perspective* [**[PDF]**](https://arxiv.org/pdf/2412.07188)  
-  Yushun Dong, Yinhan He, Patrick Soga, **Song Wang**, Jundong Li.  
+- **2024 · ACM Computing Surveys**: *Knowledge Editing for Large Language Models: A Survey* [**[PDF]**](https://dl.acm.org/doi/full/10.1145/3698590)<br>
+  **Song Wang**, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li.
 
-- **Arxiv**: *A Survey of Deep Graph Learning under Distribution Shifts: From Graph Out-of-Distribution Generalization to Adaptation*  [**[PDF]**](https://arxiv.org/pdf/2410.19265)  
-  Kexin Zhang, Shuhan Liu, **Song Wang**, Weili Shi, Chen Chen, Pan Li, Sheng Li, Jundong Li, Kaize Ding.
-
-- **TMLR**: *Generative Risk Minimization for Out-of-Distribution Generalization on Graphs* [**[PDF]**](https://openreview.net/pdf?id=EcMVskXo1n)  
-**Song Wang**, Zhen Tan, Yaochen Zhu, Chuxu Zhang, Jundong Li.
-
-- **AAAI <span style="color: red;">Oral</span>**: *BrainMAP: Learning Multiple Activation Pathways in Brain Networks* [**[PDF]**](https://arxiv.org/pdf/2412.17404)   
-  **Song Wang\***, Zhenyu Lei\*, Zhen Tan, Jiaqi Ding, Xinyu Zhao, Yushun Dong, Guorong Wu, Tianlong Chen, Chen Chen, Aiying Zhang, Jundong Li.
-  
-- **AAAI <span style="color: red;">Oral</span>**: *Tuning-Free Accountable Intervention for LLM Deployment - A Metacognitive Approach*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/34710)  
-  Zhen Tan, Jie Peng, **Song Wang**, Lijie Hu, Tianlong Chen, Huan Liu.  
-
-- **AAAI**: *Revisiting Graph Contrastive Learning on Anomaly Detection: A Structural Imbalance Perspective*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/33415)  
-  Yiming Xu, Zhen Peng, Bin Shi, Xu Hua, Bo Dong, **Song Wang**, Chen Chen.  
-
-- **AAAI**: *Virtual Nodes Can Help: Tackling Distribution Shifts in Federated Graph Learning*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/33830)  
-  Xingbo Fu, Zihan Chen, Yinhan He, **Song Wang**, Binchi Zhang, Chen Chen, Jundong Li.
-
-- **TKDE (under revision)**: *Safety in Graph Machine Learning: Threats and Safeguards*  [**[PDF]**](https://arxiv.org/pdf/2405.11034)  
-**Song Wang**, Yushun Dong, Binchi Zhang, Zihan Chen, Xingbo Fu, Yinhan He, Cong Shen, Chuxu Zhang, Nitesh V. Chawla, Jundong Li.  
-
-
-
-
-
-### **2024**
-
-- **NeurIPS**: *Mixture of Demonstrations for In-Context Learning* [**[PDF]**](https://proceedings.neurips.cc/paper_files/paper/2024/file/a0da098e0031f58269efdcba40eedf47-Paper-Conference.pdf)  
-  **Song Wang\***, Zihan Chen\*, Chengshuai Shi, Cong Shen, Jundong Li.  
-
-- **ACM Computing Surveys**: *Knowledge Editing for Large Language Models: A Survey* [**[PDF]**](https://dl.acm.org/doi/full/10.1145/3698590)  
-  **Song Wang**, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li.  
-
-- **ICDM**: *Enhancing Distribution and Label Consistency for Graph Out-of-Distribution Generalization* [**[PDF]**](https://arxiv.org/pdf/2501.04102)  
-  **Song Wang**, Xiaodong Yang, Rashidul Islam, Huiyuan Chen, Minghua Xu, Jundong Li, Yiwei Cai.  
-
-- **NeurIPS SoLaR Spotlight**: *On Demonstration Selection for Improving Fairness in Language Models*  [**[PDF]**](https://openreview.net/pdf?id=V9PCoMqqdO)  
-  **Song Wang**, Peng Wang, Yushun Dong, Tong Zhou, Lu Cheng, Yangfeng Ji, Jundong Li.  
-
-- **ACL Findings**: *FastGAS: Fast Graph-based Annotation Selection for In-Context Learning* [**[PDF]**](https://arxiv.org/pdf/2406.03730)  
+- **2024 · ACL Findings**: *FastGAS: Fast Graph-based Annotation Selection for In-Context Learning* [**[PDF]**](https://arxiv.org/pdf/2406.03730)<br>
   Zihan Chen, **Song Wang**, Cong Shen, Jundong Li.
 
-- **ACL Findings**: *Knowledge Graph-Enhanced Large Language Models via Path Selection* [**[PDF]**](https://arxiv.org/pdf/2406.13862)  
+- **2024 · ACL Findings**: *Knowledge Graph-Enhanced Large Language Models via Path Selection* [**[PDF]**](https://arxiv.org/pdf/2406.13862)<br>
   Haochen Liu, **Song Wang**, Yaochen Zhu, Yushun Dong, Jundong Li.
 
-- **EMNLP Main**: *Large Language Models for Data Annotation: A Survey*  [**[PDF]**](https://arxiv.org/pdf/2402.13446)  
+- **2024 · EMNLP Main**: *Large Language Models for Data Annotation: A Survey*  [**[PDF]**](https://arxiv.org/pdf/2402.13446)<br>
   Zhen Tan\*, Dawei Li\*, **Song Wang\***, Alimohammad Beigi, Bohan Jiang, Amrita Bhattacharjee, Mansooreh Karami, Jundong Li, Lu Cheng, Huan Liu.
 
-- **EMNLP Main**: *Glue Pizza and Eat Rocks - Exploiting Vulnerabilities in Retrieval-Augmented Generative Models*  [**[PDF]**](https://arxiv.org/pdf/2406.19417)  
-  Zhen Tan, Chengshuai Zhao, Raha Moraffah, Yifan Li, **Song Wang**, Jundong Li, Tianlong Chen, Huan Liu.  
+- **2024 · EMNLP Main**: *Glue Pizza and Eat Rocks - Exploiting Vulnerabilities in Retrieval-Augmented Generative Models*  [**[PDF]**](https://arxiv.org/pdf/2406.19417)<br>
+  Zhen Tan, Chengshuai Zhao, Raha Moraffah, Yifan Li, **Song Wang**, Jundong Li, Tianlong Chen, Huan Liu.
 
-- **IEEE BigData**: *KG-CF: Knowledge Graph Completion with Context Filtering under the Guidance of Large Language Models*  [**[PDF]**](https://arxiv.org/pdf/2501.02711?)  
-  Zaiyi Zheng, Yushun Dong, **Song Wang**, Haochen Liu, Qi Wang, Jundong Li.  
+- **2024 · IEEE BigData**: *KG-CF: Knowledge Graph Completion with Context Filtering under the Guidance of Large Language Models*  [**[PDF]**](https://arxiv.org/pdf/2501.02711?)<br>
+  Zaiyi Zheng, Yushun Dong, **Song Wang**, Haochen Liu, Qi Wang, Jundong Li.
 
-- **WSDM**: *Demystify Epidemic Containment in Directed Networks: Theory and Algorithms*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3701551.3703575)  
-  Yinhan He, Chen Chen, **Song Wang**, Guanghui Min, Jundong Li.  
+### Biomedical
 
-- **CIKM**: *Understanding and Modeling Job Marketplace with Pretrained Language Models*  
-  Yaochen Zhu, Liang Wu, Binchi Zhang, **Song Wang**, Qi Guo, Liangjie Hong, Luke Simon, Jundong Li.  
+- **2026 · EMNLP Findings**: *NS-Copilot: An LLM-Driven Agent System for Autonomous Neuroscience Analysis* [**[PDF]**](https://aclanthology.org/2026.findings-emnlp.751.pdf)<br>
+  Wuche Liu, Yiran Qiao, Linlin Hou, Rui Yang, Shusen Pu, **Song Wang**, Jing Ma.
 
-- **PAKDD <span style="color: red;">Best Paper</span>**: *Interpreting Pretrained Language Models via Concept Bottlenecks*  [**[PDF]**](https://link.springer.com/content/pdf/10.1007/978-981-97-2259-4_5.pdf)  
-  Zhen Tan, Lu Cheng, **Song Wang**, Yuan Bo, Jundong Li, Huan Liu.  
+- **2026 · Small Methods**: *GatorST: A Versatile Contrastive Meta-Learning Framework for Spatial Transcriptomic Data Analysis*<br>
+  Z. Zhang, Y. Liu, **Song Wang**, Q. Ma, Q. Song, J. Bian.
 
-### **2023**  
+- **2026 · arXiv**: *HeartAgent: An Autonomous Agent System for Explainable Differential Diagnosis in Cardiology* [**[PDF]**](https://arxiv.org/pdf/2603.10764)<br>
+  Shuang Zhou, K. Yu, **Song Wang**, et al.
 
-- **TKDD**: *Learning Hierarchical Task Structures for Few-shot Graph Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3635473)  
-  **Song Wang**, Yushun Dong, Xiao Huang, Chen Chen, Jundong Li.  
+- **2026 · arXiv**: *AutoAdapt: Reliable Few-Shot Adaptation under Clinical Distribution Shifts* [**[PDF]**](https://arxiv.org/pdf/2610.11162)<br>
+  **Song Wang**, Jie Peng, Daniel Hobley, Z. Plotkin, Tianlong Chen.
 
-- **EMNLP**: *Noise-Robust Fine-Tuning of Pretrained Language Models via External Guidance*  [**[PDF]**](https://arxiv.org/pdf/2311.01108)  
-  **Song Wang**, Zhen Tan, Ruocheng Guo, Jundong Li.  
+- **2026 · arXiv**: *UniMod: Enhancing Multi-Modal Medical Diagnosis through Cross-Modality and Within-Modality Alignment* [**[PDF]**](https://arxiv.org/pdf/2608.10316)<br>
+  Z. Gu, Weikai Lin, Shuang Zhou, Zihan Chen, **Song Wang**.
 
-- **ECAI**: *Fair Few-shot Learning with Auxiliary Sets*  [**[PDF]**](https://arxiv.org/pdf/2308.14338)  
-  **Song Wang**, Jing Ma, Lu Cheng, Jundong Li.  
+- **2026 · arXiv**: *PAMF: Prior-Aware Multimodal Fusion for Incomplete Time Series Data* [**[PDF]**](https://arxiv.org/pdf/2606.06328)<br>
+  Ziwen Kan, Wugeng Zheng, Tianlong Chen, **Song Wang**.
 
-- **SIGKDD**: *Federated Few-shot Learning*   [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3580305.3599347)  
-  **Song Wang**, Xingbo Fu, Chen Chen, Jundong Li.  
+- **2025 · AAAI <span style="color: red;">Oral</span>**: *BrainMAP: Learning Multiple Activation Pathways in Brain Networks* [**[PDF]**](https://arxiv.org/pdf/2412.17404)<br>
+  **Song Wang\***, Zhenyu Lei\*, Zhen Tan, Jiaqi Ding, Xinyu Zhao, Yushun Dong, Guorong Wu, Tianlong Chen, Chen Chen, Aiying Zhang, Jundong Li.
 
-- **SIGKDD**: *Contrastive Meta-Learning for Few-shot Node Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3580305.3599288)  
-  **Song Wang\***, Zhen Tan\*, Huan Liu, Jundong Li.  
+- **2025 · WSDM**: *Demystify Epidemic Containment in Directed Networks: Theory and Algorithms*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3701551.3703575)<br>
+  Yinhan He, Chen Chen, **Song Wang**, Guanghui Min, Jundong Li.
 
-- **TKDE**: *Fairness in Graph Mining: A Survey*  [**[PDF]**](https://arxiv.org/pdf/2204.09888)  
-  Yushun Dong, Jing Ma, **Song Wang**, Chen Chen, Jundong Li.  
+<details markdown="1">
+<summary>Other publications in graph learning and trustworthy AI</summary>
 
-- **AAAI**: *Interpreting Unfairness in Graph Neural Networks via Training Node Attribution*  
-  Yushun Dong, **Song Wang**, Jing Ma, Ninghao Liu, Jundong Li.  
+- **2026 · ACM TKDD**: *A Survey of Deep Graph Learning under Distribution Shifts: From Graph Out-of-Distribution Generalization to Adaptation*  [**[PDF]**](https://arxiv.org/pdf/2410.19265) [**[Paper]**](https://doi.org/10.1145/3785475)<br>
+  Kexin Zhang, Shuhan Liu, **Song Wang**, Weili Shi, Chen Chen, Pan Li, Sheng Li, Jundong Li, Kaize Ding.
 
-- **WSDM**: *Few-shot Node Classification with Extremely Weak Supervision*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3539597.3570435)  
-  **Song Wang**, Yushun Dong, Kaize Ding, Chen Chen, Jundong Li.  
+- **2026 · IEEE TKDE**: *Safety in Graph Machine Learning: Threats and Safeguards*  [**[PDF]**](https://arxiv.org/pdf/2405.11034) [**[Paper]**](https://doi.org/10.1109/TKDE.2026.3660054)<br>
+  **Song Wang**, Yushun Dong, Binchi Zhang, Zihan Chen, Xingbo Fu, Yinhan He, Cong Shen, Chuxu Zhang, Nitesh V. Chawla, Jundong Li.
 
-### **2022**  
+- **2025 · KDD Dataset Track**: *Fairness-Aware Graph Learning: A Benchmark*<br>
+  Yushun Dong, **Song Wang**, Zhenyu Lei, Zaiyi Zheng, Jing Ma, Chen Chen, Jundong Li.
 
-- **LoG (Spotlight)**: *Transductive Linear Probing: A Novel Framework for Few-Shot Node Classification*  [**[PDF]**](https://proceedings.mlr.press/v198/tan22a/tan22a.pdf)  
-  Zhen Tan\*, **Song Wang\***, Kaize Ding\*, Jundong Li, Huan Liu.  
+- **2025 · ICLR <span style="color: red;">Spotlight</span>**: *CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models* [**[PDF]**](https://arxiv.org/pdf/2407.02408) [**[GitHub]**](https://github.com/SongW-SW/CEB)<br>
+  **Song Wang\***, Peng Wang\*, Tong Zhou, Yushun Dong, Zhen Tan, Jundong Li.
 
-- **NeurIPS**: *Graph Few-shot Learning with Task-specific Structures*  [**[PDF]**](https://proceedings.neurips.cc/paper_files/paper/2022/file/fe47dd3fd8e7eb43187d42d65083e383-Paper-Conference.pdf)  
-  **Song Wang**, Chen Chen, Jundong Li.  
+- **2025 · ICLR**: *Graph Neural Networks Are More Than Filters: Revisiting and Benchmarking from A Spectral Perspective* [**[PDF]**](https://arxiv.org/pdf/2412.07188)<br>
+  Yushun Dong, Yinhan He, Patrick Soga, **Song Wang**, Jundong Li.
 
-- **SIGKDD**: *Task-Adaptive Few-shot Node Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3534678.3539265)  
-  **Song Wang**, Kaize Ding, Chuxu Zhang, Chen Chen, Jundong Li.  
+- **2025 · TMLR**: *Generative Risk Minimization for Out-of-Distribution Generalization on Graphs* [**[PDF]**](https://openreview.net/pdf?id=EcMVskXo1n)<br>
+  **Song Wang**, Zhen Tan, Yaochen Zhu, Chuxu Zhang, Jundong Li.
 
-- **IJCAI**: *FAITH: Few-Shot Graph Classification with Hierarchical Task Graphs*  [**[PDF]**](https://arxiv.org/pdf/2205.02435)  
-  **Song Wang**, Yushun Dong, Xiao Huang, Chen Chen, Jundong Li.  
+- **2025 · AAAI**: *Revisiting Graph Contrastive Learning on Anomaly Detection: A Structural Imbalance Perspective*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/33415)<br>
+  Yiming Xu, Zhen Peng, Bin Shi, Xu Hua, Bo Dong, **Song Wang**, Chen Chen.
 
+- **2025 · AAAI**: *Virtual Nodes Can Help: Tackling Distribution Shifts in Federated Graph Learning*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/33830)<br>
+  Xingbo Fu, Zihan Chen, Yinhan He, **Song Wang**, Binchi Zhang, Chen Chen, Jundong Li.
 
+- **2024 · ICDM**: *Enhancing Distribution and Label Consistency for Graph Out-of-Distribution Generalization* [**[PDF]**](https://arxiv.org/pdf/2501.04102)<br>
+  **Song Wang**, Xiaodong Yang, Rashidul Islam, Huiyuan Chen, Minghua Xu, Jundong Li, Yiwei Cai.
+
+- **2024 · NeurIPS SoLaR Spotlight**: *On Demonstration Selection for Improving Fairness in Language Models*  [**[PDF]**](https://openreview.net/pdf?id=V9PCoMqqdO)<br>
+  **Song Wang**, Peng Wang, Yushun Dong, Tong Zhou, Lu Cheng, Yangfeng Ji, Jundong Li.
+
+- **2024 · CIKM**: *Understanding and Modeling Job Marketplace with Pretrained Language Models*<br>
+  Yaochen Zhu, Liang Wu, Binchi Zhang, **Song Wang**, Qi Guo, Liangjie Hong, Luke Simon, Jundong Li.
+
+- **2024 · PAKDD <span style="color: red;">Best Paper</span>**: *Interpreting Pretrained Language Models via Concept Bottlenecks*  [**[PDF]**](https://link.springer.com/content/pdf/10.1007/978-981-97-2259-4_5.pdf)<br>
+  Zhen Tan, Lu Cheng, **Song Wang**, Yuan Bo, Jundong Li, Huan Liu.
+
+- **2024 · TKDD**: *Learning Hierarchical Task Structures for Few-shot Graph Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3635473)<br>
+  **Song Wang**, Yushun Dong, Xiao Huang, Chen Chen, Jundong Li.
+
+- **2023 · EMNLP**: *Noise-Robust Fine-Tuning of Pretrained Language Models via External Guidance*  [**[PDF]**](https://arxiv.org/pdf/2311.01108)<br>
+  **Song Wang**, Zhen Tan, Ruocheng Guo, Jundong Li.
+
+- **2023 · ECAI**: *Fair Few-shot Learning with Auxiliary Sets*  [**[PDF]**](https://arxiv.org/pdf/2308.14338)<br>
+  **Song Wang**, Jing Ma, Lu Cheng, Jundong Li.
+
+- **2023 · SIGKDD**: *Federated Few-shot Learning*   [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3580305.3599347)<br>
+  **Song Wang**, Xingbo Fu, Chen Chen, Jundong Li.
+
+- **2023 · SIGKDD**: *Contrastive Meta-Learning for Few-shot Node Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3580305.3599288)<br>
+  **Song Wang\***, Zhen Tan\*, Huan Liu, Jundong Li.
+
+- **2023 · TKDE**: *Fairness in Graph Mining: A Survey*  [**[PDF]**](https://arxiv.org/pdf/2204.09888)<br>
+  Yushun Dong, Jing Ma, **Song Wang**, Chen Chen, Jundong Li.
+
+- **2023 · AAAI**: *Interpreting Unfairness in Graph Neural Networks via Training Node Attribution*<br>
+  Yushun Dong, **Song Wang**, Jing Ma, Ninghao Liu, Jundong Li.
+
+- **2023 · WSDM**: *Few-shot Node Classification with Extremely Weak Supervision*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3539597.3570435)<br>
+  **Song Wang**, Yushun Dong, Kaize Ding, Chen Chen, Jundong Li.
+
+- **2022 · LoG (Spotlight)**: *Transductive Linear Probing: A Novel Framework for Few-Shot Node Classification*  [**[PDF]**](https://proceedings.mlr.press/v198/tan22a/tan22a.pdf)<br>
+  Zhen Tan\*, **Song Wang\***, Kaize Ding\*, Jundong Li, Huan Liu.
+
+- **2022 · NeurIPS**: *Graph Few-shot Learning with Task-specific Structures*  [**[PDF]**](https://proceedings.neurips.cc/paper_files/paper/2022/file/fe47dd3fd8e7eb43187d42d65083e383-Paper-Conference.pdf)<br>
+  **Song Wang**, Chen Chen, Jundong Li.
+
+- **2022 · SIGKDD**: *Task-Adaptive Few-shot Node Classification*  [**[PDF]**](https://dl.acm.org/doi/pdf/10.1145/3534678.3539265)<br>
+  **Song Wang**, Kaize Ding, Chuxu Zhang, Chen Chen, Jundong Li.
+
+- **2022 · IJCAI**: *FAITH: Few-Shot Graph Classification with Hierarchical Task Graphs*  [**[PDF]**](https://arxiv.org/pdf/2205.02435)<br>
+  **Song Wang**, Yushun Dong, Xiao Huang, Chen Chen, Jundong Li.
+
+</details>
 
 [Full Publication List (Google Scholar)](https://scholar.google.com/citations?user=H_xgjeAAAAAJ&hl=en)
 
