@@ -100,6 +100,7 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 
 ## 🔥 _News and Updates_
+- *2026.12*: &nbsp;🎉 Two papers, [**MemRouter**](https://arxiv.org/abs/2605.00356) and [**Dual-Cache Latent Space Communication**](https://arxiv.org/abs/2608.20617), have been accepted at **AAAI 2027**!
 - *2026.12*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) appeared at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) appeared in **EMNLP 2026 Findings**.
 - *2026.12*: &nbsp;🎉 [**Metacognitive Self-Correction for Multi-Agent System**](https://aclanthology.org/2026.findings-acl.1168/) appeared in **ACL 2026 Findings**.
 - *2026.06*: &nbsp;🎉 Four papers are accepted at **ICML 2026**! See you in Seoul (virtually)!  
@@ -200,14 +201,17 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 #### Efficiency
 
+- **2027 · AAAI (accepted)**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)<br>
+  Tianyu Hu, Weikai Lin, Weizhi Zhang, Zihan Chen, Yangming Shi, Jing Ma, Zhen Tan, **Song Wang**.
+
+- **2027 · AAAI (accepted)**: *Dual-Cache Latent Space Communication between Heterogeneous Language Models* [**[PDF]**](https://arxiv.org/pdf/2608.20617)<br>
+  Jiyao Liu, Qi Zhang, Yaoyi Jia, Ziwen Kan, **Song Wang**.
+
 - **2026 · EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)<br>
   Bo Yan, Weikai Lin, **Song Wang**.
 
 - **2026 · ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)<br>
   Junhong Lin, Xinyue Zeng, Jie Zhu, **Song Wang**, Julian Shun, Jun Wu, Dawei Zhou.
-
-- **2026 · arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)<br>
-  Tianyu Hu, Weikai Lin, Weizhi Zhang, Jing Ma, **Song Wang**.
 
 - **2026 · arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)<br>
   Bo Yan, Qi Zhang, Zhen Tan, Tianlong Chen, **Song Wang**.
