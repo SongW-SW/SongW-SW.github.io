@@ -100,12 +100,13 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 
 ## 🔥 _News and Updates_
-- *2026.12*: &nbsp;🎉 Two papers, [**MemRouter**](https://arxiv.org/abs/2605.00356) and [**Dual-Cache Latent Space Communication**](https://arxiv.org/abs/2608.20617), have been accepted at **AAAI 2027**!
-- *2026.12*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) appeared at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) appeared in **EMNLP 2026 Findings**.
-- *2026.12*: &nbsp;🎉 [**Metacognitive Self-Correction for Multi-Agent System**](https://aclanthology.org/2026.findings-acl.1168/) appeared in **ACL 2026 Findings**.
-- *2026.06*: &nbsp;🎉 Four papers are accepted at **ICML 2026**! See you in Seoul (virtually)!  
-- *2026.01*: &nbsp;🎉 Four papers are accepted at **ICLR 2026**! See you in Rio de Janeiro (virtually)!
-- *2025.08*: &nbsp;🎉 Three papers are accepted at **NeurIPS 2025**! See you in San Diego (definitely)!
+- *2026.11.30*: &nbsp;🎉 Two papers, [**MemRouter**](https://arxiv.org/abs/2605.00356) and [**Dual-Cache Latent Space Communication**](https://arxiv.org/abs/2608.20617), were accepted at **AAAI 2027**!
+- *2026.09.24*: &nbsp;🎉 Two papers, [**Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning**](https://arxiv.org/abs/2509.26383) and [**JARVIS-Bench**](https://neurips.cc/virtual/2026/loc/atlanta/poster/138895), were accepted at **NeurIPS 2026**!
+- *2026.08.20*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) was accepted at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) was accepted to **EMNLP 2026 Findings**.
+- *2026.04.30*: &nbsp;🎉 Four papers were accepted at **ICML 2026**! See you in Seoul (virtually)!
+- *2026.04.04*: &nbsp;🎉 [**Metacognitive Self-Correction for Multi-Agent System**](https://aclanthology.org/2026.findings-acl.1168/) was accepted to **ACL 2026 Findings**.
+- *2026.01.22*: &nbsp;🎉 Four papers were accepted at **ICLR 2026**! See you in Rio de Janeiro (virtually)!
+- *2025.09*: &nbsp;🎉 Three papers are accepted at **NeurIPS 2025**! See you in San Diego (definitely)!
 - *2025.08*: &nbsp;🎉 Six papers (two main conference papers are first-authored) are accepted at **EMNLP 2025** (3 main and 3 findings)! See you in Suzhou (maybe)!
 - *2025.07*: &nbsp;🎉 We are hosting [**The 1st Lock-LLM Workshop: Prevent Unauthorized Knowledge Use from LLMs**](https://lock-llm.github.io/) at **NeurIPS 2025**! See you in San Diego!
 <!-- - *2025.07*: &nbsp;🎉 One paper **Text-Attributed Graph Anomaly Detection via Multi-Scale Cross- and Uni-Modal Contrastive Learning** is accepted at **ECAI 2025**! -->
@@ -115,12 +116,12 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 - *2025.01*: &nbsp;🎉 Three papers (one **<span style="color: red;">Spotlight</span>** first-author, one first-author) are accepted at **ICLR 2025**! See you (maybe) in Singapore! 
 - *2025.01*: &nbsp;🎉 Our paper (first-author), **Generative Risk Minimization for Out-of-Distribution Generalization on Graphs,** is accepted at **TMLR**! 
 - *2024.12*: &nbsp;🎉 Four papers (one first-author **<span style="color: red;">Oral</span>**, one **<span style="color: red;">Oral</span>**) are accepted at **AAAI 2025**! See you in Philadelphia!
-- *2024.10*: &nbsp;🎉 Two papers are accepted at **EMNLP 2024 Main**! See you in Miami!
 - *2024.10*: &nbsp;🎉 Two papers on **Fairness in Large Language Models** are accepted at **NeurIPS SoLaR <span style="color: red;">(One Spotlight)</span>**!
-- *2024.10*: &nbsp;🎉 Our paper, **"Mixture of Demonstrations for In-Context Learning,"** is accepted at **NeurIPS 2024**! See you in Vancouver!
 <!-- - *2024.10*: &nbsp;🎉 One paper is accepted at **IEEE BigData 2024**! -->
 <!-- - *2024.10*: &nbsp;🎉 One paper is accepted at **WSDM 2024**! -->
 <!-- - *2024.10*: &nbsp;🎉 Our paper, **"Federated Graph Learning with Graphless Clients,"** is accepted at **TMLR**!  -->
+- *2024.09*: &nbsp;🎉 Our paper, **"Mixture of Demonstrations for In-Context Learning,"** is accepted at **NeurIPS 2024**! See you in Vancouver!
+- *2024.09*: &nbsp;🎉 Two papers are accepted at **EMNLP 2024 Main**! See you in Miami!
 - *2024.09*: &nbsp;🎉 Published **"Enhancing Distribution and Label Consistency for Graph Out-of-Distribution Generalization"** at **ICDM 2024**.
 - *2024.09*: &nbsp;🎉 Our survey **"Knowledge Editing for Large Language Models: A Survey,"** is accepted at **ACM Computing Surveys**.
 <!-- - *2024.07*: &nbsp;🎉 Our paper, **"Understanding and Modeling Job Marketplace with Pretrained Language Models,"** is accepted at **CIKM 2024 Applied Research Track**! -->
@@ -207,6 +208,9 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 - **2027 · AAAI (accepted)**: *Dual-Cache Latent Space Communication between Heterogeneous Language Models* [**[PDF]**](https://arxiv.org/pdf/2608.20617)<br>
   Jiyao Liu, Qi Zhang, Yaoyi Jia, Ziwen Kan, **Song Wang**.
 
+- **2026 · NeurIPS**: *Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning* [**[PDF]**](https://arxiv.org/pdf/2509.26383)<br>
+  Junhong Lin, Shicheng Liu, Jinyeop Song, **Song Wang**, Julian Shun, Yada Zhu.
+
 - **2026 · EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)<br>
   Bo Yan, Weikai Lin, **Song Wang**.
 
@@ -226,6 +230,9 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
   Dongwei Wang, Zijie Liu, **Song Wang**, Yuxin Ren, Jianing Deng, Jingtong Hu, Tianlong Chen, Huanrui Yang.
 
 #### Utility
+
+- **2026 · NeurIPS**: *JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces* [**[PDF]**](https://arxiv.org/pdf/2611.40844)<br>
+  Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang, …, **Song Wang**, Aylin Caliskan, Jindong Wang, Xiao Luo, Yankai Chen, Kai Shu, Xue Liu, Philip S. Yu.
 
 - **2026 · KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)<br>
   Junhong Lin, Bing Zhang, **Song Wang**, Ziyan Liu, Dan Gutfreund, Julian Shun, Yada Zhu.
