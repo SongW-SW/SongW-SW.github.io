@@ -184,41 +184,56 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 ### Agentic System
 
-- **2026 · KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)<br>
-  Junhong Lin, Bing Zhang, **Song Wang**, Ziyan Liu, Dan Gutfreund, Julian Shun, Yada Zhu.
-
-- **2026 · EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)<br>
-  Bo Yan, Weikai Lin, **Song Wang**.
-
-- **2026 · ACL Findings**: *Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction* [**[PDF]**](https://aclanthology.org/2026.findings-acl.1168.pdf)<br>
-  Xu Shen, Qi Zhang, **Song Wang**, Zhen Tan, Xinyu Zhao, Laura Yao, Vaishnav Tadiparthi, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari, Kwonjoon Lee, Tianlong Chen.
-
-- **2026 · ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)<br>
-  Junhong Lin, Xinyue Zeng, Jie Zhu, **Song Wang**, Julian Shun, Jun Wu, Dawei Zhou.
-
-- **2026 · ICLR**: *FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6c7154e394e24c69409256ccf8bf0804-Abstract-Conference.html)<br>
-  Xu Shen, **Song Wang**, Zhen Tan, Laura Yao, Xinyu Zhao, Kaidi Xu, Xin Wang, Tianlong Chen.
-
-- **2026 · arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)<br>
-  Tianyu Hu, Weikai Lin, Weizhi Zhang, Jing Ma, **Song Wang**.
+#### Security
 
 - **2026 · arXiv**: *PROVISO: Provenance-Informed Action Selection for Secure LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27115)<br>
   Bo Yan, Qi Zhang, Ziwen Kan, Fnu Suya, **Song Wang**.
 
-- **2026 · arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)<br>
-  Bo Yan, Qi Zhang, Zhen Tan, Tianlong Chen, **Song Wang**.
-
-- **2026 · arXiv**: *SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models* [**[PDF]**](https://arxiv.org/pdf/2610.26793)<br>
-  Ruizhi Qian, Lei Shi, Tianyu Hu, Bo Yan, **Song Wang**, Yu Tian.
-
 - **2026 · arXiv**: *HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety* [**[PDF]**](https://arxiv.org/pdf/2608.17597)<br>
   Yajing Bai, Jinhao Duan, Jie Peng, Xianfeng Wu, Sijia Liu, **Song Wang**, Tianlong Chen.
+
+- **2025 · AAAI <span style="color: red;">Oral</span>**: *Tuning-Free Accountable Intervention for LLM Deployment - A Metacognitive Approach*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/34710)<br>
+  Zhen Tan, Jie Peng, **Song Wang**, Lijie Hu, Tianlong Chen, Huan Liu.
+
+- **2024 · EMNLP Main**: *Glue Pizza and Eat Rocks - Exploiting Vulnerabilities in Retrieval-Augmented Generative Models*  [**[PDF]**](https://arxiv.org/pdf/2406.19417)<br>
+  Zhen Tan, Chengshuai Zhao, Raha Moraffah, Yifan Li, **Song Wang**, Jundong Li, Tianlong Chen, Huan Liu.
+
+#### Efficiency
+
+- **2026 · EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)<br>
+  Bo Yan, Weikai Lin, **Song Wang**.
+
+- **2026 · ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)<br>
+  Junhong Lin, Xinyue Zeng, Jie Zhu, **Song Wang**, Julian Shun, Jun Wu, Dawei Zhou.
+
+- **2026 · arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)<br>
+  Tianyu Hu, Weikai Lin, Weizhi Zhang, Jing Ma, **Song Wang**.
+
+- **2026 · arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)<br>
+  Bo Yan, Qi Zhang, Zhen Tan, Tianlong Chen, **Song Wang**.
 
 - **2025 · NeurIPS**: *BetaConform: Efficient MAP Estimation of LLM Ensemble Judgment Performance with Prior Transfer*<br>
   Huaizhi Qu, Inyoung Choi, Zhen Tan, **Song Wang**, Sukwon Yun, Qi Long, Faizan Siddiqui, Kwonjoon Lee, Tianlong Chen.
 
 - **2025 · NeurIPS**: *Multi-Agent Debate for LLM Judges with Adaptive Stability Detection*<br>
   Tianyu Hu, Zhen Tan, **Song Wang**, Huaizhi Qu, Tianlong Chen.
+
+- **2025 · EMNLP Findings**: *FIER: Fine-Grained and Efficient KV Cache Retrieval for Long-context LLM Inference*<br>
+  Dongwei Wang, Zijie Liu, **Song Wang**, Yuxin Ren, Jianing Deng, Jingtong Hu, Tianlong Chen, Huanrui Yang.
+
+#### Utility
+
+- **2026 · KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)<br>
+  Junhong Lin, Bing Zhang, **Song Wang**, Ziyan Liu, Dan Gutfreund, Julian Shun, Yada Zhu.
+
+- **2026 · ACL Findings**: *Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction* [**[PDF]**](https://aclanthology.org/2026.findings-acl.1168.pdf)<br>
+  Xu Shen, Qi Zhang, **Song Wang**, Zhen Tan, Xinyu Zhao, Laura Yao, Vaishnav Tadiparthi, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari, Kwonjoon Lee, Tianlong Chen.
+
+- **2026 · ICLR**: *FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6c7154e394e24c69409256ccf8bf0804-Abstract-Conference.html)<br>
+  Xu Shen, **Song Wang**, Zhen Tan, Laura Yao, Xinyu Zhao, Kaidi Xu, Xin Wang, Tianlong Chen.
+
+- **2026 · arXiv**: *SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models* [**[PDF]**](https://arxiv.org/pdf/2610.26793)<br>
+  Ruizhi Qian, Lei Shi, Tianyu Hu, Bo Yan, **Song Wang**, Yu Tian.
 
 - **2025 · NeurIPS**: *Hierarchical Demonstration Order Optimization for Many-shot In-Context Learning*<br>
   Yinhan He, Wendy Zheng, **Song Wang**, Zaiyi Zheng, Yushun Dong, Yaochen Zhu, Jundong Li.
@@ -235,9 +250,6 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 - **2025 · EMNLP Findings**: *From Cross-Task Examples to In-Task Prompts: A Graph-Based Pseudo-Labeling Framework for In-context Learning*<br>
   Zihan Chen, **Song Wang**, Xingbo Fu, Chengshuai Shi, Zhenyu Lei, Cong Shen, Jundong Li.
 
-- **2025 · EMNLP Findings**: *FIER: Fine-Grained and Efficient KV Cache Retrieval for Long-context LLM Inference*<br>
-  Dongwei Wang, Zijie Liu, **Song Wang**, Yuxin Ren, Jianing Deng, Jingtong Hu, Tianlong Chen, Huanrui Yang.
-
 - **2025 · EMNLP Findings**: *CoRAG: Enhancing Hybrid Retrieval-Augmented Generation through a Cooperative Retriever Architecture*<br>
   Zaiyi Zheng, **Song Wang**, Zihan Chen, Yaochen Zhu, Yinhan He, Liangjie Hong, Qi Guo, Jundong Li.
 
@@ -246,9 +258,6 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 - **2025 · ICLR**: *Reasoning of Large Language Models over Knowledge Graphs with Super-Relations*  [**[PDF]**](https://openreview.net/pdf?id=rTCJ29pkuA)<br>
   **Song Wang**, Junhong Lin, Xiaojie Guo, Julian Shun, Jundong Li, Yada Zhu.
-
-- **2025 · AAAI <span style="color: red;">Oral</span>**: *Tuning-Free Accountable Intervention for LLM Deployment - A Metacognitive Approach*  [**[PDF]**](https://ojs.aaai.org/index.php/AAAI/article/view/34710)<br>
-  Zhen Tan, Jie Peng, **Song Wang**, Lijie Hu, Tianlong Chen, Huan Liu.
 
 - **2024 · NeurIPS**: *Mixture of Demonstrations for In-Context Learning* [**[PDF]**](https://proceedings.neurips.cc/paper_files/paper/2024/file/a0da098e0031f58269efdcba40eedf47-Paper-Conference.pdf)<br>
   **Song Wang\***, Zihan Chen\*, Chengshuai Shi, Cong Shen, Jundong Li.
@@ -264,9 +273,6 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 - **2024 · EMNLP Main**: *Large Language Models for Data Annotation: A Survey*  [**[PDF]**](https://arxiv.org/pdf/2402.13446)<br>
   Zhen Tan\*, Dawei Li\*, **Song Wang\***, Alimohammad Beigi, Bohan Jiang, Amrita Bhattacharjee, Mansooreh Karami, Jundong Li, Lu Cheng, Huan Liu.
-
-- **2024 · EMNLP Main**: *Glue Pizza and Eat Rocks - Exploiting Vulnerabilities in Retrieval-Augmented Generative Models*  [**[PDF]**](https://arxiv.org/pdf/2406.19417)<br>
-  Zhen Tan, Chengshuai Zhao, Raha Moraffah, Yifan Li, **Song Wang**, Jundong Li, Tianlong Chen, Huan Liu.
 
 - **2024 · IEEE BigData**: *KG-CF: Knowledge Graph Completion with Context Filtering under the Guidance of Large Language Models*  [**[PDF]**](https://arxiv.org/pdf/2501.02711?)<br>
   Zaiyi Zheng, Yushun Dong, **Song Wang**, Haochen Liu, Qi Wang, Jundong Li.
