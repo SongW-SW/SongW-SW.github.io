@@ -100,6 +100,8 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 
 ## 🔥 _News and Updates_
+- *2026.12*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) appeared at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) appeared in **EMNLP 2026 Findings**.
+- *2026.12*: &nbsp;🎉 [**Metacognitive Self-Correction for Multi-Agent System**](https://aclanthology.org/2026.findings-acl.1168/) appeared in **ACL 2026 Findings**.
 - *2026.06*: &nbsp;🎉 Four papers are accepted at **ICML 2026**! See you in Seoul (virtually)!  
 - *2026.01*: &nbsp;🎉 Four papers are accepted at **ICLR 2026**! See you in Rio de Janeiro (virtually)!
 - *2025.08*: &nbsp;🎉 Three papers are accepted at **NeurIPS 2025**! See you in San Diego (definitely)!
@@ -159,6 +161,80 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 
 ## 📜 _Selected Publications_
+
+### **2026**
+
+#### World Model
+
+- **arXiv**: *ViLFlow: Parallel Vision-Language Generation with Continuous Latent Flows* [**[PDF]**](https://arxiv.org/pdf/2611.24240)  
+  Kevin Zhai, Bian Sun, Zhenyi Wang, **Song Wang**.
+
+- **arXiv**: *PatientWM: Towards Generalizable Clinical World Models via Unified Patient States* [**[PDF]**](https://arxiv.org/pdf/2610.17059)  
+  Ziwen Kan, Jie Peng, Bo Yan, Daniel Hobley, Zheng Zhang, Yu Tian, Tianlong Chen, **Song Wang**.
+
+- **arXiv**: *SafeDream: Safety World Model for Proactive Early Jailbreak Detection* [**[PDF]**](https://arxiv.org/pdf/2604.16824)  
+  Bo Yan, Weikai Lin, Yaochen Zhu, **Song Wang**.
+
+- **arXiv**: *VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2609.25376)  
+  J. Xu, Q. Jin, M. Chen, **Song Wang**, Y. Sui, Y. Shi.
+
+- **arXiv**: *Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models* [**[PDF]**](https://arxiv.org/pdf/2610.38661)  
+  J. Xu, X. Hu, M. Chen, **Song Wang**, Y. Ye, Y. Shi.
+
+- **Preprint**: *A Survey of World Model Benchmarks* [**[Project]**](https://world-model-benchmarks.github.io/)  
+  Zheng Zhang, Zhixiang Guo, Yuan Si, Siyuan Liang, Shunyu Liu, Weibo Gao, **Song Wang**, et al.
+
+#### Agentic System
+
+- **KDD**: *How Much Reasoning Do Retrieval-Augmented Models Add beyond LLMs? A Benchmarking Framework for Multi-Hop Inference over Hybrid Knowledge* [**[PDF]**](https://arxiv.org/pdf/2602.10210)  
+  Junhong Lin, B. Zhang, **Song Wang**, et al.
+
+- **EMNLP Main**: *The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents* [**[PDF]**](https://aclanthology.org/2026.emnlp-main.1577.pdf)  
+  Bo Yan, Weikai Lin, **Song Wang**.
+
+- **ACL Findings**: *Metacognitive Self-Correction for Multi-Agent System via Prototype-Guided Next-Execution Reconstruction* [**[PDF]**](https://aclanthology.org/2026.findings-acl.1168.pdf)  
+  X. Shen, Q. Zhang, **Song Wang**, Zhen Tan, et al.
+
+- **ICLR**: *Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models* [**[Paper]**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html)  
+  Junhong Lin, Xinyue Zeng, Jie Zhu, **Song Wang**, Julian Shun, Jun Wu, Dawei Zhou.
+
+- **ICLR**: *FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning*  
+  X. Shen, **Song Wang**, Zhen Tan, et al.
+
+- **arXiv**: *MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents* [**[PDF]**](https://arxiv.org/pdf/2605.00356)  
+  Tianyu Hu, Weikai Lin, W. Zhang, Jing Ma, **Song Wang**.
+
+- **arXiv**: *PROVISO: Provenance-Informed Action Selection for Secure LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27115)  
+  Bo Yan, Q. Zhang, Ziwen Kan, F. Suya, **Song Wang**.
+
+- **arXiv**: *PORA: Learning When More Reasoning Pays Off for LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27119)  
+  Bo Yan, Q. Zhang, Zhen Tan, Tianlong Chen, **Song Wang**.
+
+- **arXiv**: *SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models* [**[PDF]**](https://arxiv.org/pdf/2610.26793)  
+  R. Qian, L. Shi, Tianyu Hu, Bo Yan, **Song Wang**, Yu Tian.
+
+- **arXiv**: *HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety* [**[PDF]**](https://arxiv.org/pdf/2608.17597)  
+  Y. Bai, J. Duan, Jie Peng, X. Wu, S. Liu, **Song Wang**, Tianlong Chen.
+
+#### Biomedical
+
+- **EMNLP Findings**: *NS-Copilot: An LLM-Driven Agent System for Autonomous Neuroscience Analysis* [**[PDF]**](https://aclanthology.org/2026.findings-emnlp.751.pdf)  
+  Wuche Liu, Yiran Qiao, Linlin Hou, Rui Yang, Shusen Pu, **Song Wang**, Jing Ma.
+
+- **Small Methods**: *GatorST: A Versatile Contrastive Meta-Learning Framework for Spatial Transcriptomic Data Analysis*  
+  Z. Zhang, Y. Liu, **Song Wang**, Q. Ma, Q. Song, J. Bian.
+
+- **arXiv**: *HeartAgent: An Autonomous Agent System for Explainable Differential Diagnosis in Cardiology* [**[PDF]**](https://arxiv.org/pdf/2603.10764)  
+  Shuang Zhou, K. Yu, **Song Wang**, et al.
+
+- **arXiv**: *AutoAdapt: Reliable Few-Shot Adaptation under Clinical Distribution Shifts* [**[PDF]**](https://arxiv.org/pdf/2610.11162)  
+  **Song Wang**, Jie Peng, Daniel Hobley, Z. Plotkin, Tianlong Chen.
+
+- **arXiv**: *UniMod: Enhancing Multi-Modal Medical Diagnosis through Cross-Modality and Within-Modality Alignment* [**[PDF]**](https://arxiv.org/pdf/2608.10316)  
+  Z. Gu, Weikai Lin, Shuang Zhou, Zihan Chen, **Song Wang**.
+
+- **arXiv**: *PAMF: Prior-Aware Multimodal Fusion for Incomplete Time Series Data* [**[PDF]**](https://arxiv.org/pdf/2606.06328)  
+  Ziwen Kan, Wugeng Zheng, Tianlong Chen, **Song Wang**.
 
 ### **2025**
 
