@@ -103,6 +103,7 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 - *2026.11.30*: &nbsp;🎉 Two papers, [**MemRouter**](https://arxiv.org/abs/2605.00356) and [**Dual-Cache Latent Space Communication**](https://arxiv.org/abs/2608.20617), were accepted at **AAAI 2027**!
 - *2026.09.24*: &nbsp;🎉 Two papers, [**Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning**](https://arxiv.org/abs/2509.26383) and [**JARVIS-Bench**](https://neurips.cc/virtual/2026/loc/atlanta/poster/138895), were accepted at **NeurIPS 2026**!
 - *2026.08.20*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) was accepted at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) was accepted to **EMNLP 2026 Findings**.
+- *2026.07.08*: &nbsp;🎉 [**Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction**](https://arxiv.org/abs/2609.27355) was accepted at **COLM 2026**!
 - *2026.04.30*: &nbsp;🎉 Four papers were accepted at **ICML 2026**! See you in Seoul (virtually)!
 - *2026.04.04*: &nbsp;🎉 [**Metacognitive Self-Correction for Multi-Agent System**](https://aclanthology.org/2026.findings-acl.1168/) was accepted to **ACL 2026 Findings**.
 - *2026.01.22*: &nbsp;🎉 Four papers were accepted at **ICLR 2026**! See you in Rio de Janeiro (virtually)!
@@ -187,6 +188,9 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 ### Agentic System
 
 #### Security
+
+- **2026 · COLM**: *Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction* [**[PDF]**](https://arxiv.org/pdf/2609.27355)<br>
+  Jialu Wang, Jianing Deng, Shuqing Luo, Yuanzhe Li, Dongwei Wang, Jingtong Hu, Huanrui Yang, **Song Wang**, Tianlong Chen.
 
 - **2026 · arXiv**: *PROVISO: Provenance-Informed Action Selection for Secure LLM Agents* [**[PDF]**](https://arxiv.org/pdf/2610.27115)<br>
   Bo Yan, Qi Zhang, Ziwen Kan, Fnu Suya, **Song Wang**.
