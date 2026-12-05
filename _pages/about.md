@@ -416,7 +416,6 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 Beyond research, I enjoy:  
 🏊‍🚴🏃 **Triathlon**    
 ⚾ **Baseball**   
-🎮 **Esports**, especially competitive League of Legends (Solo/Duo Ranked Master, Top 0.5% in North America server)  
 🌟 **Exploration** Applications of AI for social good (e.g., personalized chatbot on social media)
 
 
