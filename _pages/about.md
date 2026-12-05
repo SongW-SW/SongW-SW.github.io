@@ -152,13 +152,17 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 ## 🧑‍🤝‍🧑 _Group Members_
 
-* [**Tianyu Hu**](https://tyrionhuu.github.io/): PhD Student, CS, 2026 - Present
+* [**Tianyu Hu**](https://ai.ucf.edu/people/students/#:~:text=Tianyu%20Hu): PhD Student, CS, 2026 - Present
 
 * [**Ziwen Kan**](https://ai.ucf.edu/people/students/#:~:text=Ziwen%20Kan): PhD Student
 
 * [**Bo Yan**](https://ai.ucf.edu/people/students/#:~:text=Bo%20Yan): PhD Student
 
 * [**Bian Sun**](https://ai.ucf.edu/people/students/#:~:text=Bian%20Sun): PhD Student
+
+* [**Lei Shi**](https://ai.ucf.edu/people/students/#:~:text=Lei%20Shi): PhD Student, co-advised with [**Dr. Mubarak Shah**](https://vision.eecs.ucf.edu/faculty/shah.html)
+
+* [**Wugeng Zheng**](https://ai.ucf.edu/people/students/#:~:text=Wugeng%20Zheng): PhD Student, co-advised with [**Dr. Mubarak Shah**](https://vision.eecs.ucf.edu/faculty/shah.html)
 
 
 
