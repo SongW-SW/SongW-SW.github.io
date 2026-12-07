@@ -101,6 +101,7 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
 
 ## 🔥 _News and Updates_
 - *2026.11.30*: &nbsp;🎉 Two papers, [**MemRouter**](https://arxiv.org/abs/2605.00356) and [**Dual-Cache Latent Space Communication**](https://arxiv.org/abs/2608.20617), were accepted at **AAAI 2027**!
+- *2026.11.30*: &nbsp;🎉 **MedSEO: A Dynamic Agentic Framework for Clinical Tasks via Interpretable Specialized Expert Orchestration** was accepted to the **AAAI 2027 Special Track on AI for Social Impact**!
 - *2026.09.24*: &nbsp;🎉 Two papers, [**Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning**](https://arxiv.org/abs/2509.26383) and [**JARVIS-Bench**](https://neurips.cc/virtual/2026/loc/atlanta/poster/138895), were accepted at **NeurIPS 2026**!
 - *2026.08.20*: &nbsp;🎉 [**The Menu Is an Execution Prior**](https://aclanthology.org/2026.emnlp-main.1577/) was accepted at **EMNLP 2026 Main**, and [**NS-Copilot**](https://aclanthology.org/2026.findings-emnlp.751/) was accepted to **EMNLP 2026 Findings**.
 - *2026.07.08*: &nbsp;🎉 [**Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction**](https://arxiv.org/abs/2609.27355) was accepted at **COLM 2026**!
@@ -299,6 +300,9 @@ Our lab explores four interconnected themes, unified by the goal of building AI 
   Zaiyi Zheng, Yushun Dong, **Song Wang**, Haochen Liu, Qi Wang, Jundong Li.
 
 ### Biomedical
+
+- **2027 · AAAI Special Track on AI for Social Impact (accepted)**: *MedSEO: A Dynamic Agentic Framework for Clinical Tasks via Interpretable Specialized Expert Orchestration*<br>
+  Dinara Aliyeva, Farica Zhuang, Zhao Zhang, Shu Yang, Zixuan Wen, Nicholas Konz, Shyam Sriram, Jinhao Duan, Duy Duong-Tran, Christos Davatzikos, **Song Wang**, Li Shen, Tianlong Chen.
 
 - **2026 · EMNLP Findings**: *NS-Copilot: An LLM-Driven Agent System for Autonomous Neuroscience Analysis* [**[PDF]**](https://aclanthology.org/2026.findings-emnlp.751.pdf)<br>
   Wuche Liu, Yiran Qiao, Linlin Hou, Rui Yang, Shusen Pu, **Song Wang**, Jing Ma.
